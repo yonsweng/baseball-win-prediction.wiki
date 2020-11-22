@@ -10,7 +10,7 @@
 
 ## The prediction function
 
-### An Input
+### An input
 * A state (given + hidden)
 
 ### An output
