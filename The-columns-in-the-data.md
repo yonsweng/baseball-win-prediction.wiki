@@ -1,3 +1,8 @@
+## The used columns
+
+## The unused columns
+
+## Not determined
 * GAME_ID
 * AWAY_TEAM_ID
 * INN_CT
