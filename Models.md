@@ -1,6 +1,6 @@
-## Dynamics function
+## The dynamics function
 
-### A input
+### An input
 * A state (given + hidden)
 
 ### Outputs
@@ -8,9 +8,9 @@
 * A reward
 * A done state
 
-## Prediction function
+## The prediction function
 
-### Inputs
+### An Input
 * A state (given + hidden)
 
 ### An output
